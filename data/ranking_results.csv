@@ -1,0 +1,19 @@
+query,rank,doc_id,relevant
+python basics,1,doc-101,yes
+python basics,2,doc-104,no
+python basics,3,doc-102,yes
+python basics,4,doc-110,no
+python basics,5,doc-107,no
+python basics,6,doc-103,yes
+vector databases,1,doc-205,no
+vector databases,2,doc-201,yes
+vector databases,3,doc-202,yes
+vector databases,4,doc-209,no
+vector databases,5,doc-203,no
+vector databases,6,doc-211,no
+model monitoring,1,doc-301,yes
+model monitoring,2,doc-305,yes
+model monitoring,3,doc-309,no
+model monitoring,4,doc-302,no
+model monitoring,5,doc-304,yes
+model monitoring,6,doc-310,no
